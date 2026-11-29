@@ -1,0 +1,10 @@
+2026-11-29 13:28:23 | INFO | __main__ | application started
+2026-11-29 13:28:23 | INFO | document_processing | model training started
+2026-11-29 13:28:23 | WARNING | document_processing | unsupported format
+2026-11-29 13:28:23 | INFO | __main__ | application completed
+2026-11-29 13:29:08 | INFO | __main__ | application started
+2026-11-29 13:29:08 | INFO | document_processing | model training started
+2026-11-29 13:29:08 | WARNING | document_processing | unsupported format
+2026-11-29 13:29:08 | INFO | __main__ | application completed
+2026-11-29 13:29:08 | ERROR | __main__ | application start failed!
+2026-11-29 13:29:08 | CRITICAL | __main__ | application broke
