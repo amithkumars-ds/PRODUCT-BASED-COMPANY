@@ -3,5 +3,9 @@ venv/
 .vscode/
 .DS_Store
 
+# cache
+__pycache__/
+*.py[cod]
+
 # documents
 docs/
