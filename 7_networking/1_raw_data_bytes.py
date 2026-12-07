@@ -1,0 +1,5 @@
+data = bytes([0x48, 0x65, 0x6C, 0x6C, 0x6F])
+
+print(data)
+print(data.hex())
+print(data.decode())
