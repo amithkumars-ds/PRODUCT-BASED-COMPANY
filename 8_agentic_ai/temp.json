@@ -1,0 +1,13 @@
+[
+    ResponseFunctionToolCall(
+        arguments='{"city":"Bengaluru"}',
+        call_id="call_3bd1d40db6bb4f73ab78e6ba6498e88d",
+        name="get_weather",
+        type="function_call",
+        id="fc_0f3765803a94f1b1006b169da82cbc87d0b1d2adce01c95198",
+        async_=None,
+        caller=None,
+        namespace=None,
+        status="completed",
+    )
+]
