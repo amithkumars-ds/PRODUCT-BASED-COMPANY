@@ -2,6 +2,7 @@
 venv/
 .vscode/
 .DS_Store
+data/
 
 # cache
 __pycache__/
