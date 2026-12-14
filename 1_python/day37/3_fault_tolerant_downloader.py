@@ -23,4 +23,3 @@ with ThreadPoolExecutor(max_workers=5) as executor:
             print(result.result())
         except Exception as e:
             print(e)
-
